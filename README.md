@@ -88,6 +88,18 @@ open to     data / app internships · collaboration · mentoring
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
+<h2 align="center">👋 Say Hi</h2>
+
+<p align="center">
+Visited? Leave a note in the guestbook: say hi, share what you're building, or ask me anything.
+</p>
+
+<p align="center">
+  <a href="https://github.com/BeniSpec/BeniSpec/discussions"><img src="https://img.shields.io/badge/SAY%20HI-GUESTBOOK-34d399?style=for-the-badge&logo=github&logoColor=white" alt="Say hi in the guestbook" /></a>
+</p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
