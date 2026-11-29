@@ -20,9 +20,10 @@
   <a href="https://www.linkedin.com/in/benat-siraj-ahmed"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:benatsiraj83@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ec4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/beni_au1/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <!-- OPTIONAL: upload your resume PDF to the assets folder, then remove the comment marks around the next line
-  <a href="assets/Benat_Siraj_Ahmed_Resume.pdf"><img src="https://img.shields.io/badge/RESUME-34d399?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
-  -->
+  <br/>
+  <!-- NOTE: upload both PDFs to the assets folder first, with exactly these file names -->
+  <a href="assets/Benat_Siraj_Ahmed_Resume_Software_Development.pdf"><img src="https://img.shields.io/badge/RESUME-SOFTWARE-34d399?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume: Software Development" /></a>
+  <a href="assets/Benat_Siraj_Ahmed_Resume_Data_Analytics.pdf"><img src="https://img.shields.io/badge/RESUME-DATA%20ANALYTICS-34d399?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume: Data Analytics" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
