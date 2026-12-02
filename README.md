@@ -21,9 +21,9 @@
   <a href="mailto:benatsiraj83@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ec4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/beni_au1/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <br/>
-  <!-- NOTE: upload both PDFs to the assets folder first, with exactly these file names -->
-  <a href="assets/Benat_Siraj_Ahmed_Resume_Software_Development.pdf"><img src="https://img.shields.io/badge/RESUME-SOFTWARE-34d399?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume: Software Development" /></a>
-  <a href="assets/Benat_Siraj_Ahmed_Resume_Data_Analytics.pdf"><img src="https://img.shields.io/badge/RESUME-DATA%20ANALYTICS-34d399?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume: Data Analytics" /></a>
+  <!-- Resumes are on Google Drive with restricted access: visitors must request access and I approve each request. -->
+  <a href="https://drive.google.com/file/d/1VznxZFDnWXn2XXUstEVJaKOb5q8f1N57/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-SOFTWARE%20%28ON%20REQUEST%29-34d399?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume: Software Development (access on request)" /></a>
+  <a href="https://drive.google.com/file/d/1UC0E_ukHODAG7LUULBAzKKzC_6yU6TJ5/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-DATA%20ANALYTICS%20%28ON%20REQUEST%29-34d399?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume: Data Analytics (access on request)" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
